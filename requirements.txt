@@ -1,0 +1,19 @@
+# Core runtime
+torch>=2.0.0
+torchaudio
+ffmpeg-python
+moviepy
+sentencepiece
+transformers
+python-dotenv
+pytest
+soundfile
+pydub
+# Optional: librosa for advanced audio processing
+# librosa
+tqdm
+
+# NOTE: Replace or pin the correct NVIDIA NeMo Canary package/version below.
+# For Canary v2 you may need a private package name such as `nemo-canary` or similar.
+# Add the correct package when you have the install instructions from NVIDIA.
+# nemo-canary==<VERSION>
